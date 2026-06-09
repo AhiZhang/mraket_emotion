@@ -1,0 +1,27 @@
+build/
+out/
+.vs/
+.vscode/
+.idea/
+*.o
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.a
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# 运行产物
+logs/
+data/*.db
+data/*.csv
+!data/sample/**
+
+# vcpkg 本地缓存
+vcpkg_installed/

@@ -1,0 +1,47 @@
+{
+  "data_provider": {
+    "type": "csv_replay",
+    "csv_replay": {
+      "data_dir": "./data/sample"
+    },
+    "tushare": {
+      "token": "YOUR_TUSHARE_TOKEN_HERE",
+      "api_url": "http://api.tushare.pro",
+      "timeout_seconds": 15,
+      "max_retries": 3,
+      "retry_interval_ms": 1000
+    },
+    "closed_end_funds": [
+      {
+        "code": "500056",
+        "name": "国投瑞银瑞福进取"
+      }
+    ]
+  },
+
+  "computation": {
+    "rolling_window_days": 250,
+    "lfs_ma_days": 22,
+    "min_history_days": 30,
+    "pca_components": 1
+  },
+
+  "storage": {
+    "type": "csv",
+    "sqlite_path": "./data/sentiment.db",
+    "csv_path":    "./data/sentiment.csv",
+    "history_csv_path": "./data/daily_indicators.csv"
+  },
+
+  "logging": {
+    "log_file": "./logs/emotion_calculator.log",
+    "level": "info",
+    "console": true
+  },
+
+  "schedule": {
+    "run_for_date": "",
+    "backfill_from": "",
+    "backfill_to": ""
+  }
+}

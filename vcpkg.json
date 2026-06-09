@@ -1,0 +1,11 @@
+{
+  "name": "emotion-calculator",
+  "version-string": "0.1.0",
+  "description": "A股市场情绪计算器 (ADL/换手率/折价率 + PCA)",
+  "dependencies": [
+    "eigen3",
+    "nlohmann-json",
+    "curl",
+    "sqlite3"
+  ]
+}
